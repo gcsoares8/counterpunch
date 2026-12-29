@@ -1,0 +1,19 @@
+{
+  "name": "counterpunch",
+  "version": "0.1.0",
+  "description": "A playable simulator of AI-powered fraud: build a 90-day defense, take a deepfake campaign, answer to the board.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
