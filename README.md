@@ -1,14 +1,23 @@
-# Counterpunch
+# 🥊 Counterpunch
 
-*They cloned your CFO. Now what?*
+**They cloned your CFO. Now what?** · [Leia em português](README.pt-BR.md)
 
-**A playable simulator of AI-powered fraud.** You lead AI security at a fictional freight company. You have 90 days, a short budget and room for two hires. Then a campaign arrives by email, cloned voice and fake video, and you see what your choices were worth.
+![Counterpunch: a blue glove, your program, meets a red glove, the scam](docs/images/cover.png)
 
-It runs in the browser, takes about five minutes and is available in **English, Português (Brasil) and Español**.
+Counterpunch is a **playable simulator of AI-powered fraud**. You lead security at a fictional company with 90 days and a short budget. Then you face a scam that arrives by email, cloned voice and fake video.
 
-![A round of the campaign: the cloned CFO calls, with the result with and without a program](docs/images/round.png)
+**What's inside**
 
-> **Everything is made up.** The company, the people and the messages are fictional. The odds are design assumptions of this simulator, not statistics about real fraud. See [the model](docs/MODEL.md).
+- Hiring decisions and five controls, including verified callback and dual approval
+- The same campaign against two companies: one with a security program, one without
+- A one-page board report covering money lost, time to detect and business friction
+- English, Portuguese and Spanish, right in the browser, in about 5 minutes
+
+**Who it's for:** CISOs and security leaders, fraud, risk and compliance teams, finance departments and security awareness owners.
+
+**Why it matters:** it turns an abstract risk into a concrete conversation about priorities, cost and process. Even when someone is fooled, a good process can stop the payment.
+
+> The company, the people and the odds are fictional, created for the simulation. They are not statistics about real fraud. See [the model](docs/MODEL.md).
 
 ## How it plays
 
@@ -17,6 +26,8 @@ It runs in the browser, takes about five minutes and is available in **English, 
 3. **Answer to the board.** A one-page report with money lost, time to detect, friction for the business, the odds over 4,000 simulated campaigns, what each choice was worth and what to do next.
 
 ![The report to the board, comparing results with and without the program](docs/images/report.png)
+
+![A round of the campaign: the cloned CFO calls, with the result with and without a program](docs/images/round.png)
 
 ## What it argues
 
@@ -66,6 +77,10 @@ The page is static, so any static host can serve the repository root as it is.
 Both companies face the same random draws, so the only difference between them is the program. The same trick powers the **challenge link** in the report: it carries the campaign, and whoever opens it builds their own plan.
 
 **To add a language**, copy `src/locales/en.json`, translate the values, and add the code to `LANGUAGES` in `src/i18n.js` and to the list in `scripts/build.mjs`. The tests check for missing keys and placeholders.
+
+## Built with
+
+Plain JavaScript with no runtime dependencies, developed with [Claude Code](https://claude.com/claude-code).
 
 ## Related
 
