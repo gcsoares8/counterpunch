@@ -1,6 +1,6 @@
 # 🥊 Counterpunch
 
-**They cloned your CFO. Now what?** · [Leia em português](README.pt-BR.md)
+**They cloned your CFO. Now what?** · **[Play it now](https://gcsoares8.github.io/counterpunch/)** · [Leia em português](README.pt-BR.md)
 
 ![Counterpunch: a blue glove, your program, meets a red glove, the scam](docs/images/cover.png)
 
@@ -37,6 +37,8 @@ Counterpunch is a **playable simulator of AI-powered fraud**. You lead security 
 - **An exception is a decision.** Skipping a rule "just this once" weakens every process control on the day it matters.
 
 ## Run it
+
+The quickest way is to [play it in the browser](https://gcsoares8.github.io/counterpunch/). To run it on your own machine:
 
 You need [Node.js](https://nodejs.org) 22 or newer. The game itself has no dependencies.
 
