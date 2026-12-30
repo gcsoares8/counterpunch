@@ -23,3 +23,10 @@ jobs:
         run: npm test
       - name: Single-file build
         run: npm run build
+      - name: play.cmd starts the game
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          Start-Process cmd -ArgumentList '/c', 'play.cmd'
+          $page = Invoke-WebRequest http://127.0.0.1:8790/ -MaximumRetryCount 10 -RetryIntervalSec 2
+          if ($page.Content -notmatch 'Counterpunch') { throw 'The page did not load' }

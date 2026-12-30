@@ -11,7 +11,7 @@ const types = {
   '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2',
 };
 
-createServer(async (request, response) => {
+const server = createServer(async (request, response) => {
   try {
     const path = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
     const relative = normalize(path === '/' ? 'index.html' : path.slice(1));
@@ -23,4 +23,13 @@ createServer(async (request, response) => {
   } catch {
     response.writeHead(404).end('Not found');
   }
-}).listen(port, '127.0.0.1', () => console.log(`Counterpunch is running at http://127.0.0.1:${port}`));
+});
+
+server.on('error', (error) => {
+  console.error(error.code === 'EADDRINUSE'
+    ? `Port ${port} is already in use. If Counterpunch is already open, use http://127.0.0.1:${port}. Otherwise set PORT to another number.`
+    : error.message);
+  process.exit(1);
+});
+
+server.listen(port, '127.0.0.1', () => console.log(`Counterpunch is running at http://127.0.0.1:${port}`));

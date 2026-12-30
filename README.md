@@ -32,14 +32,21 @@ You need [Node.js](https://nodejs.org) 22 or newer. The game itself has no depen
 ```
 git clone https://github.com/gcsoares8/counterpunch.git
 cd counterpunch
-npm start
 ```
 
-Then open `http://127.0.0.1:8790`.
+**Windows:** double-click `play.cmd`. It starts the game and opens the browser. Close its window to stop.
+
+**Any system:** run this and open `http://127.0.0.1:8790`.
+
+```
+node scripts/serve.mjs
+```
+
+The address only works on your machine, while the server is running. `npm start` does the same thing. If PowerShell answers that running scripts is disabled, use `npm.cmd` instead of `npm`.
 
 | Goal | Command |
 |---|---|
-| Play locally | `npm start` |
+| Play locally | `node scripts/serve.mjs` |
 | Run the tests | `npm test` |
 | Build one HTML file that opens with a double click | `npm install`, then `npm run build` (writes `dist/counterpunch.html`) |
 
